@@ -33,8 +33,8 @@ You can edit directly on github.com: open `index.html`, click the pencil icon, m
 
 **Social Lab photos:**
 1. Upload your photos to `images/social-lab/`, e.g. `murder-mystery-1.jpg`.
-2. In the VENTURES section, change each `src="images/social-lab/placeholder.svg"` to your file name, and update the `alt="..."` (a short description of the photo) and the caption under it.
-3. For more photos, copy a whole `<figure> … </figure>` block.
+2. In the VENTURES section, copy a whole `<figure> … </figure>` block and change the `src="..."` to your file name, the `alt="..."` (a short description of the photo) and the caption.
+3. Rows hold 3 photos on desktop, so 3, 6 or 9 look best.
 
 Only use photos you have the right to publish, and ask people before posting pictures where they can be recognised.
 
