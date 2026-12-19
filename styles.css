@@ -1,0 +1,161 @@
+/* ==============================================================
+   Lucy Wamboi – portfolio styles
+   Colours and fonts are set once here. Change them in :root.
+   ============================================================== */
+
+:root {
+  --navy: #14213d;        /* headings, main text */
+  --text: #2b3445;        /* body text */
+  --muted: #5a6475;       /* secondary text */
+  --accent: #0f766e;      /* teal: buttons, numbers, links */
+  --accent-dark: #0b5a54;
+  --bg: #ffffff;
+  --bg-alt: #f4f6f8;      /* alternating section background */
+  --border: #dde2e8;
+  --radius: 10px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1, h2, h3, h4 { color: var(--navy); line-height: 1.25; margin: 0 0 0.5em; }
+h2 { font-size: 1.75rem; margin-bottom: 1.5rem; }
+h3 { font-size: 1.125rem; }
+h4 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent-dark); }
+p { margin: 0 0 1em; }
+a { color: var(--accent-dark); }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.container { width: min(1100px, 100% - 2.5rem); margin-inline: auto; }
+.narrow { max-width: 780px; }
+.center { text-align: center; justify-content: center; }
+.small { font-size: 0.9rem; color: var(--muted); margin-top: 1rem; }
+
+.skip-link {
+  position: absolute; left: -999px; top: 0.5rem;
+  background: var(--navy); color: #fff; padding: 0.5rem 1rem; z-index: 100;
+}
+.skip-link:focus { left: 0.5rem; }
+
+/* ---------- Header / nav ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--border);
+}
+.nav { display: flex; align-items: center; justify-content: space-between; min-height: 3.75rem; gap: 1rem; }
+.nav-name { font-weight: 700; color: var(--navy); text-decoration: none; }
+.nav-links { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
+.nav-links a { color: var(--text); text-decoration: none; font-size: 0.95rem; }
+.nav-links a:hover { color: var(--accent-dark); }
+
+/* ---------- Hero ---------- */
+.hero { padding: 5rem 0 3.5rem; }
+.eyebrow { color: var(--accent-dark); font-weight: 600; letter-spacing: 0.04em; margin-bottom: 0.5rem; }
+.hero h1 { font-size: clamp(2.25rem, 5vw, 3.25rem); margin-bottom: 0.75rem; }
+.headline { font-size: clamp(1.2rem, 2.4vw, 1.5rem); color: var(--navy); font-weight: 600; max-width: 34ch; }
+.intro { max-width: 62ch; color: var(--text); }
+
+.buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+.btn {
+  display: inline-block; padding: 0.7rem 1.4rem;
+  border: 2px solid var(--accent); border-radius: var(--radius);
+  color: var(--accent-dark); background: #fff;
+  font-weight: 600; text-decoration: none;
+  transition: background 0.15s, color 0.15s;
+}
+.btn:hover { background: #e7f3f2; }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-dark); color: #fff; border-color: var(--accent-dark); }
+
+/* ---------- Impact numbers ---------- */
+.impact { background: var(--navy); color: #fff; padding: 2.5rem 0; }
+.impact-grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem;
+}
+.impact-number { display: block; font-size: 2rem; font-weight: 700; color: #5eead4; line-height: 1.2; }
+.impact-label { display: block; font-size: 0.95rem; color: #d6dce6; margin-top: 0.35rem; }
+
+/* ---------- Sections ---------- */
+.section { padding: 4.5rem 0; }
+.section-alt { background: var(--bg-alt); }
+
+/* ---------- Timeline ---------- */
+.timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--border); }
+.timeline-item { position: relative; padding: 0 0 2.25rem 1.75rem; }
+.timeline-item::before {
+  content: ""; position: absolute; left: -8px; top: 0.4rem;
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--accent); border: 3px solid var(--bg-alt);
+}
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-earlier::before { background: var(--muted); }
+.dates { font-size: 0.9rem; font-weight: 600; color: var(--accent-dark); margin-bottom: 0.25rem; }
+.org { color: var(--muted); font-size: 0.95rem; margin-bottom: 0.5rem; }
+.timeline-item ul { margin: 0; padding-left: 1.1rem; }
+.timeline-item li { margin-bottom: 0.35rem; }
+
+/* ---------- Cards ---------- */
+.card-grid { display: grid; gap: 1.5rem; }
+.card-grid.two { grid-template-columns: repeat(2, 1fr); }
+.card-grid.three { grid-template-columns: repeat(3, 1fr); }
+.card {
+  background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1.5rem;
+}
+.card p:last-child { margin-bottom: 0; }
+
+.tag-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.tag-list li {
+  background: var(--bg-alt); border: 1px solid var(--border); border-radius: 999px;
+  padding: 0.2rem 0.75rem; font-size: 0.9rem;
+}
+
+.levels { margin: 0; }
+.levels div { display: flex; justify-content: space-between; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+.levels dt { font-weight: 600; color: var(--navy); }
+.levels dd { margin: 0; color: var(--muted); }
+
+.plain-list { list-style: none; margin: 0; padding: 0; }
+.plain-list li { margin-bottom: 1rem; }
+.plain-list strong { color: var(--navy); }
+
+/* ---------- Projects ---------- */
+.case-study { margin-bottom: 1.5rem; border-top: 4px solid var(--accent); }
+.case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 1rem; }
+.label {
+  display: inline-block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.05em; color: var(--accent-dark); margin-bottom: 0.5rem;
+}
+.label-progress { color: #8a4b00; }
+.label-soon { color: var(--muted); }
+
+/* ---------- Footer ---------- */
+.site-footer { padding: 1.5rem 0; font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--border); }
+.site-footer p { margin: 0; }
+
+/* ---------- Tablet & mobile ---------- */
+@media (max-width: 900px) {
+  .impact-grid { grid-template-columns: repeat(2, 1fr); }
+  .card-grid.three, .case-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .nav-links { display: none; } /* one-page site: hero buttons and scrolling are enough on phones */
+  .hero { padding: 3rem 0 2.5rem; }
+  .section { padding: 3.25rem 0; }
+  .card-grid.two { grid-template-columns: 1fr; }
+  .impact-number { font-size: 1.6rem; }
+  .btn { flex: 1 1 auto; text-align: center; }
+}
