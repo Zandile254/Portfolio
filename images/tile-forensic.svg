@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustration of a magnifying glass over a ledger with a flagged transaction">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <!-- fund-flow network -->
+  <g stroke="#334155" stroke-width="2"><line x1="470" y1="70" x2="560" y2="120"/><line x1="470" y1="70" x2="420" y2="150"/><line x1="560" y1="120" x2="520" y2="200"/><line x1="420" y1="150" x2="520" y2="200"/><line x1="520" y1="200" x2="590" y2="260"/></g>
+  <line x1="420" y1="150" x2="520" y2="200" stroke="#ef4444" stroke-width="3" stroke-dasharray="6 5"/>
+  <g fill="#5eead4"><circle cx="470" cy="70" r="9"/><circle cx="560" cy="120" r="9"/><circle cx="590" cy="260" r="9"/></g>
+  <circle cx="420" cy="150" r="10" fill="#f59e0b"/><circle cx="520" cy="200" r="11" fill="#ef4444"/>
+  <!-- transaction list -->
+  <rect x="40" y="40" width="330" height="280" rx="10" fill="#f8fafc"/>
+  <g fill="#cbd5e1">
+    <rect x="60" y="64" width="120" height="10" rx="3"/><rect x="290" y="64" width="60" height="10" rx="3"/>
+    <rect x="60" y="96" width="150" height="10" rx="3"/><rect x="290" y="96" width="60" height="10" rx="3"/>
+    <rect x="60" y="192" width="130" height="10" rx="3"/><rect x="290" y="192" width="60" height="10" rx="3"/>
+    <rect x="60" y="224" width="100" height="10" rx="3"/><rect x="290" y="224" width="60" height="10" rx="3"/>
+    <rect x="60" y="256" width="140" height="10" rx="3"/><rect x="290" y="256" width="60" height="10" rx="3"/>
+    <rect x="60" y="288" width="110" height="10" rx="3"/><rect x="290" y="288" width="60" height="10" rx="3"/>
+  </g>
+  <!-- flagged rows -->
+  <rect x="50" y="120" width="310" height="28" rx="5" fill="#fee2e2"/>
+  <rect x="60" y="129" width="140" height="10" rx="3" fill="#ef4444"/><rect x="290" y="129" width="60" height="10" rx="3" fill="#ef4444"/>
+  <rect x="50" y="152" width="310" height="28" rx="5" fill="#fef3c7"/>
+  <rect x="60" y="161" width="120" height="10" rx="3" fill="#d97706"/><rect x="290" y="161" width="60" height="10" rx="3" fill="#d97706"/>
+  <!-- magnifying glass -->
+  <circle cx="250" cy="150" r="62" fill="#ffffff" fill-opacity="0.15" stroke="#14213d" stroke-width="12"/>
+  <line x1="294" y1="194" x2="350" y2="250" stroke="#14213d" stroke-width="18" stroke-linecap="round"/>
+  <line x1="294" y1="194" x2="350" y2="250" stroke="#0f766e" stroke-width="8" stroke-linecap="round"/>
+</svg>

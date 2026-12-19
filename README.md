@@ -11,6 +11,7 @@ Plain HTML and CSS with no build step: GitHub Pages serves the files exactly as 
 | `index.html` | All the text on the site. Each section is marked with a comment block, e.g. `<!-- EXPERIENCE -->`. |
 | `styles.css` | Colours, fonts and layout. Colours are set once at the top under `:root`. |
 | `cv/` | Your CV PDF goes here (see below). |
+| `images/` | The four hero tile pictures, plus `images/social-lab/` for Social Lab photos. |
 
 ## Updating content
 
@@ -23,6 +24,19 @@ You can edit directly on github.com: open `index.html`, click the pencil icon, m
   `<a href="https://github.com/Zandile254/your-repo">View on GitHub</a>`
 - **Update a skill level:** in the SKILLS section, change the text inside `<dd> … </dd>`.
 - **Special characters:** write `&amp;` for `&` inside the HTML.
+
+## Changing pictures
+
+**Hero tiles** (Finance & Accounting, Forensic Analytics, Data Projects, Entrepreneurship): these are illustrations for now. To use a photo:
+1. Upload it to the `images` folder (landscape, roughly 16:9, under ~500 KB), e.g. `finance.jpg`.
+2. In the HERO section of `index.html`, change that tile's `src="images/tile-finance.svg"` to `src="images/finance.jpg"`.
+
+**Social Lab photos:**
+1. Upload your photos to `images/social-lab/`, e.g. `murder-mystery-1.jpg`.
+2. In the VENTURES section, change each `src="images/social-lab/placeholder.svg"` to your file name, and update the `alt="..."` (a short description of the photo) and the caption under it.
+3. For more photos, copy a whole `<figure> … </figure>` block.
+
+Only use photos you have the right to publish, and ask people before posting pictures where they can be recognised.
 
 ## Adding your CV
 

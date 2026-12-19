@@ -24,6 +24,7 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#ventures">Ventures</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -33,26 +34,55 @@
 
     <!-- ============================================================
          HERO
-         Name, headline, short intro and the three main buttons.
+         Left: name, focus line, tagline, intro and the three buttons.
+         Right: four picture tiles that jump to sections of the page.
          CV button: put your PDF at cv/Lucy-Wamboi-CV.pdf
          (or change the href below to match your file name).
+         TILE PICTURES: to use your own photo, put it in images/ and
+         change the tile's src="" (e.g. images/finance.jpg). Keep the
+         alt="" text short and descriptive. Photos look best in a
+         16:9 landscape shape.
          ============================================================ -->
     <section class="hero" id="top">
-      <div class="container">
-        <p class="eyebrow">CPA (K) · Berlin, Germany</p>
-        <h1>Lucy Anita Wamboi</h1>
-        <p class="headline">Forensic accountant and former Audit Manager, now working with finance data and analytics.</p>
-        <p class="intro">
-          I'm a CPA (K) and former Audit Manager with 7+ years in statutory and forensic audit in Kenya.
-          I've led eight statutory audits, traced fund flows for banks, NGOs and SACCOs, and found
-          27,718 missing ledger entries in a single review. I'm now in Berlin, studying for an MSc in
-          Data Science, AI and Digital Business, and moving into finance data, BI and fraud analytics roles.
-        </p>
-        <div class="buttons">
-          <a class="btn btn-primary" href="cv/Lucy-Wamboi-CV.pdf" target="_blank" rel="noopener">View CV</a>
-          <a class="btn" href="https://www.linkedin.com/in/lucy-wamboi-forensicaccountant/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="#contact">Contact</a>
+      <div class="container hero-card">
+
+        <div class="hero-text">
+          <p class="eyebrow">CPA (K) · Berlin, Germany</p>
+          <h1>Lucy Anita Wamboi</h1>
+          <p class="focus">Finance · Forensic Accounting · Data Analytics</p>
+          <p class="tagline">Understanding the numbers. Investigating the story. Building solutions with data.</p>
+          <p class="intro">
+            I'm a CPA (K) and former Audit Manager with 7+ years in statutory and forensic audit in Kenya.
+            I've led eight statutory audits, traced fund flows for banks, NGOs and SACCOs, and found
+            27,718 missing ledger entries in a single review. I'm now in Berlin, studying for an MSc in
+            Data Science, AI and Digital Business, and moving into finance data, BI and fraud analytics roles.
+          </p>
+          <div class="buttons">
+            <a class="btn btn-primary" href="cv/Lucy-Wamboi-CV.pdf" target="_blank" rel="noopener">View CV</a>
+            <a class="btn" href="https://www.linkedin.com/in/lucy-wamboi-forensicaccountant/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="#contact">Contact</a>
+          </div>
         </div>
+
+        <nav class="tiles" aria-label="Areas of work">
+          <a class="tile" href="#experience">
+            <img src="images/tile-finance.svg" alt="" width="640" height="360">
+            <span>Finance &amp; Accounting</span>
+          </a>
+          <a class="tile" href="#forensic">
+            <img src="images/tile-forensic.svg" alt="" width="640" height="360">
+            <span>Forensic Analytics</span>
+          </a>
+          <a class="tile" href="#projects">
+            <img src="images/tile-data.svg" alt="" width="640" height="360">
+            <span>Data Projects</span>
+          </a>
+          <a class="tile" href="#ventures">
+            <img src="images/tile-ventures.svg" alt="" width="640" height="360">
+            <span>Entrepreneurship</span>
+          </a>
+        </nav>
+
       </div>
     </section>
 
@@ -142,8 +172,9 @@
             </ul>
           </li>
 
-          <!-- Brian Forensics: part-time forensic contractor -->
-          <li class="timeline-item">
+          <!-- Brian Forensics: part-time forensic contractor
+               (id="forensic" is where the Forensic Analytics tile jumps to) -->
+          <li class="timeline-item" id="forensic">
             <p class="dates">Nov 2023 – Jan 2026</p>
             <h3>Forensic Contractor (part-time) · Brian Forensics LLP</h3>
             <p class="org">Client names are confidential; engagements are described by sector</p>
@@ -293,35 +324,14 @@
     </section>
 
     <!-- ============================================================
-         PROJECTS
-         The first card is the EquipTrace case study.
-         The others are "in progress" / "coming soon" cards. When a
+         DATA PROJECTS
+         "In progress" / "coming soon" cards. When a
          project is ready: change the label, update the text and
          add a link to its GitHub repo.
          ============================================================ -->
     <section class="section" id="projects">
       <div class="container">
-        <h2>Projects</h2>
-
-        <!-- EquipTrace case study -->
-        <article class="card case-study">
-          <p class="label">Case study</p>
-          <h3>EquipTrace: equipment tracking for event businesses</h3>
-          <div class="case-grid">
-            <div>
-              <h4>Problem</h4>
-              <p>Event and production businesses manage a lot of equipment across many jobs. Keeping track of what they own, where it is and what's available is a day-to-day operational challenge.</p>
-            </div>
-            <div>
-              <h4>What I did</h4>
-              <p>Defined the product vision and requirements, shaped features, user management and workflows, built the business model and pricing, and ran demos with prospective customers.</p>
-            </div>
-            <div>
-              <h4>Where it stands</h4>
-              <p>A working product, now in customer validation. The main lesson so far: product development and market validation need to happen together, not one after the other.</p>
-            </div>
-          </div>
-        </article>
+        <h2>Data projects</h2>
 
         <div class="card-grid two projects-grid">
 
@@ -354,9 +364,72 @@
     </section>
 
     <!-- ============================================================
+         VENTURES (Entrepreneurship tile jumps here)
+         EquipTrace case study, then "Other projects" with Social Lab.
+         SOCIAL LAB PHOTOS: upload your photos to images/social-lab/
+         and change each src="images/social-lab/placeholder.svg" to
+         your file name (e.g. images/social-lab/murder-mystery-1.jpg).
+         Update the alt="" and the caption to describe each photo.
+         To add more photos, copy a whole <figure> ... </figure> block.
+         ============================================================ -->
+    <section class="section section-alt" id="ventures">
+      <div class="container">
+        <h2>Ventures</h2>
+
+        <!-- EquipTrace case study -->
+        <article class="card case-study">
+          <p class="label">Case study</p>
+          <h3>EquipTrace: equipment tracking for event businesses</h3>
+          <div class="case-grid">
+            <div>
+              <h4>Problem</h4>
+              <p>Event and production businesses manage a lot of equipment across many jobs. Keeping track of what they own, where it is and what's available is a day-to-day operational challenge.</p>
+            </div>
+            <div>
+              <h4>What I did</h4>
+              <p>Defined the product vision and requirements, shaped features, user management and workflows, built the business model and pricing, and ran demos with prospective customers.</p>
+            </div>
+            <div>
+              <h4>Where it stands</h4>
+              <p>A working product, now in customer validation. The main lesson so far: product development and market validation need to happen together, not one after the other.</p>
+            </div>
+          </div>
+        </article>
+
+        <h3 class="subheading">Other projects</h3>
+
+        <!-- Social Lab -->
+        <article class="card">
+          <p class="label">Experiential events</p>
+          <h3>Social Lab</h3>
+          <p>
+            I help develop experiential event concepts built around interactive activities,
+            storytelling, games, strategy, roleplay and problem-solving. Events so far include a
+            Murder Mystery Night and the Echelon Investor Experience.
+          </p>
+          <div class="gallery">
+            <figure>
+              <img src="images/social-lab/placeholder.svg" alt="Photo coming soon" width="400" height="300" loading="lazy">
+              <figcaption>Murder Mystery Night</figcaption>
+            </figure>
+            <figure>
+              <img src="images/social-lab/placeholder.svg" alt="Photo coming soon" width="400" height="300" loading="lazy">
+              <figcaption>Echelon Investor Experience</figcaption>
+            </figure>
+            <figure>
+              <img src="images/social-lab/placeholder.svg" alt="Photo coming soon" width="400" height="300" loading="lazy">
+              <figcaption>Social Lab</figcaption>
+            </figure>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
          CONTACT
          ============================================================ -->
-    <section class="section section-alt" id="contact">
+    <section class="section" id="contact">
       <div class="container narrow center">
         <h2>Contact</h2>
         <p>The quickest way to reach me is by email or LinkedIn.</p>
