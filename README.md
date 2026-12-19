@@ -18,6 +18,10 @@ Plain HTML, CSS and a little JavaScript. No build step: GitHub Pages serves the 
 | `404.html` | Shown for broken links. |
 | `favicon.svg` | Browser tab icon. |
 
+## After changing styles.css or main.js
+
+Browsers keep old copies of these files. In `index.html` (and `404.html` for the stylesheet), change the version number at the end of `styles.css?v=20261219` / `main.js?v=20261219` to today's date. That makes every visitor's browser fetch the new file.
+
 ## Editing text
 
 Edit directly on github.com: open `index.html`, click the pencil icon, change the words between the tags, then **Commit changes**. Write `&amp;` for `&`.

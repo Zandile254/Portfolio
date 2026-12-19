@@ -215,6 +215,7 @@ a:hover { color: var(--forest); }
 .venture-social .venture-text p:not(.venture-label):not(.venture-lede) { color: var(--on-dark-muted); }
 .event { margin-top: 1rem; }
 .event h4 { font-size: 1.45rem; margin-bottom: 0.4rem; }
+.event-date { font-family: var(--sans); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-left: 0.6rem; vertical-align: middle; }
 .event > p { color: var(--on-dark-muted); max-width: 70ch; }
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.25rem 0 2.5rem; }
 .gallery figure { margin: 0; }
