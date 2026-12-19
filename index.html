@@ -3,111 +3,121 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lucy Anita Wamboi | Forensic Accountant &amp; Finance Data Analyst</title>
-  <meta name="description" content="CPA (K) and former Audit Manager with 7+ years in statutory and forensic audit, now working with finance data, BI and fraud analytics. Based in Berlin.">
+  <title>Lucy Anita Wamboi | Finance &amp; Forensic Analytics | CPA (K)</title>
+  <meta name="description" content="CPA (K) and former Audit Manager with 7+ years in statutory and forensic audit, now studying data science in Berlin and moving into finance data, BI and fraud analytics.">
+  <link rel="canonical" href="https://zandile254.github.io/Portfolio/">
+  <meta name="theme-color" content="#0B1F1B">
+
+  <!-- Social share preview (LinkedIn, WhatsApp, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lucy Anita Wamboi | Finance &amp; Forensic Analytics">
+  <meta property="og:description" content="CPA (K), former Audit Manager and forensic accountant, now working with finance data and analytics. Based in Berlin.">
+  <meta property="og:url" content="https://zandile254.github.io/Portfolio/">
+  <meta property="og:image" content="https://zandile254.github.io/Portfolio/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/pagella-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
 </head>
 <body>
 
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ============================================================
-       NAVIGATION
-       To add or remove a menu item, edit the <li> lines below.
-       The href must match the id="" of a <section> further down.
+       HEADER & NAVIGATION
+       To add a menu item, copy an <li>. The href must match the
+       id="" of a section below.
        ============================================================ -->
   <header class="site-header">
-    <nav class="nav container" aria-label="Main">
-      <a class="nav-name" href="#top">Lucy Wamboi</a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#ventures">Ventures</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Lucy Wamboi, back to top">LW<span>.</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span><span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#ventures">Ventures</a></li>
+          <li><a href="#writing">Writing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-gold btn-small" href="cv/Lucy-Wamboi-CV.pdf" download>Download CV</a>
+      </nav>
+    </div>
   </header>
 
   <main id="main">
 
     <!-- ============================================================
          HERO
-         Left: name, focus line, tagline, intro and the three buttons.
-         Right: four picture tiles that jump to sections of the page.
-         CV button: put your PDF at cv/Lucy-Wamboi-CV.pdf
-         (or change the href below to match your file name).
-         TILE PICTURES: to use your own photo, put it in images/ and
-         change the tile's src="" (e.g. images/finance.jpg). Keep the
-         alt="" text short and descriptive. Photos look best in a
-         16:9 landscape shape.
+         Photo: images/lucy-wamboi.jpg (portrait, about 4:5).
          ============================================================ -->
-    <section class="hero" id="top">
-      <div class="container hero-card">
-
+    <section class="hero dark" id="top">
+      <div class="container hero-grid">
         <div class="hero-text">
-          <p class="eyebrow">CPA (K) · Berlin, Germany</p>
-          <h1>Lucy Anita Wamboi</h1>
-          <p class="focus">Finance · Forensic Accounting · Data Analytics</p>
-          <p class="tagline">Understanding the numbers. Investigating the story. Building solutions with data.</p>
-          <p class="intro">
+          <p class="eyebrow">Lucy Anita Wamboi</p>
+          <h1>Finance &amp; Forensic Analytics</h1>
+          <p class="hero-roles">CPA (K) &nbsp;|&nbsp; Forensic Accountant &nbsp;|&nbsp; Data Analytics <span>(MSc in progress)</span></p>
+          <p class="hero-tagline">Understanding the numbers. Investigating the story. Building solutions with data.</p>
+          <p class="hero-intro">
             I'm a CPA (K) and former Audit Manager with 7+ years in statutory and forensic audit in Kenya.
-            I've led eight statutory audits, traced fund flows for banks, NGOs and SACCOs, and found
-            27,718 missing ledger entries in a single review. I'm now in Berlin, studying for an MSc in
-            Data Science, AI and Digital Business, and moving into finance data, BI and fraud analytics roles.
+            I'm now in Berlin, studying for an MSc in Data Science, AI and Digital Business, and moving into
+            finance data, BI and fraud analytics roles.
           </p>
-          <div class="buttons">
-            <a class="btn btn-primary" href="cv/Lucy-Wamboi-CV.pdf" target="_blank" rel="noopener">View CV</a>
-            <a class="btn" href="https://www.linkedin.com/in/lucy-wamboi-forensicaccountant/" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="btn" href="#contact">Contact</a>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#projects">View Projects <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline-light" href="cv/Lucy-Wamboi-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
           </div>
+          <ul class="hero-links">
+            <li><a href="https://www.linkedin.com/in/lucy-wamboi-forensicaccountant/" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg>
+              LinkedIn</a></li>
+            <li><a href="mailto:lucywamboi80@gmail.com">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.8l8 5.4 8-5.4V7h-.4z"/></svg>
+              lucywamboi80@gmail.com</a></li>
+          </ul>
         </div>
-
-        <nav class="tiles" aria-label="Areas of work">
-          <a class="tile" href="#experience">
-            <img src="images/tile-finance.svg" alt="" width="640" height="360">
-            <span>Finance &amp; Accounting</span>
-          </a>
-          <a class="tile" href="#forensic">
-            <img src="images/tile-forensic.svg" alt="" width="640" height="360">
-            <span>Forensic Analytics</span>
-          </a>
-          <a class="tile" href="#projects">
-            <img src="images/tile-data.svg" alt="" width="640" height="360">
-            <span>Data Projects</span>
-          </a>
-          <a class="tile" href="#ventures">
-            <img src="images/tile-ventures.svg" alt="" width="640" height="360">
-            <span>Entrepreneurship</span>
-          </a>
-        </nav>
-
+        <figure class="hero-photo">
+          <img src="images/lucy-wamboi.jpg" alt="Portrait of Lucy Anita Wamboi in a black blazer" width="900" height="1080">
+        </figure>
       </div>
     </section>
 
     <!-- ============================================================
-         KEY IMPACT NUMBERS
-         Each <li> is one tile: the big number, then a short label.
+         SELECTED ACHIEVEMENTS
+         Each <li>: icon, number, label, then one line of context.
          ============================================================ -->
-    <section class="impact" aria-label="Key impact numbers">
+    <section class="impact" aria-label="Selected achievements">
       <div class="container">
         <ul class="impact-grid">
           <li>
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="impact-icon"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 12h6M10 15h6M10 18h4"/></svg>
             <span class="impact-number">8</span>
-            <span class="impact-label">full-cycle statutory audits led as Audit Manager</span>
+            <span class="impact-label">Statutory audits led</span>
+            <span class="impact-context">Full-cycle audits across 5 sectors as Audit Manager</span>
           </li>
           <li>
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="impact-icon"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg>
             <span class="impact-number">KES 27M+</span>
-            <span class="impact-label">questionable expenditure identified in a healthcare forensic review</span>
+            <span class="impact-label">Questionable expenditure</span>
+            <span class="impact-context">Identified in a healthcare forensic review, incl. KES 16.2M suspected fraudulent</span>
           </li>
           <li>
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="impact-icon"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg>
             <span class="impact-number">27,718</span>
-            <span class="impact-label">missing general-ledger entries found in a SACCO review</span>
+            <span class="impact-label">Missing GL entries found</span>
+            <span class="impact-context">Uncovered in a SACCO forensic review</span>
           </li>
           <li>
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="impact-icon"><path d="M3 12l4-4 4 3 3-3 7 6M5 14l5 5 3-2 3 2 4-4"/></svg>
             <span class="impact-number">KES 2M+</span>
-            <span class="impact-label">HR software deal closed in business development</span>
+            <span class="impact-label">HR software deal closed</span>
+            <span class="impact-context">Business development at Wingubox Limited</span>
           </li>
         </ul>
       </div>
@@ -116,207 +126,184 @@
     <!-- ============================================================
          ABOUT
          ============================================================ -->
-    <section class="section" id="about">
-      <div class="container narrow">
-        <h2>About</h2>
-        <p>
-          I've spent seven years working with financial data: reconciliations, management reporting,
-          budgets and forensic transaction review. As an Audit Manager at Brian Forensics LLP I led
-          statutory audits and contributed to forensic investigations across banking, SACCOs, NGOs,
-          healthcare and manufacturing. I work to IFRS, ISA and IPSAS/IAS, and hold an MCom in Forensic
-          Accounting.
-        </p>
-        <p>
-          The part of the work I like most is finding what doesn't add up: tracing fund flows,
-          spotting anomalies and turning messy ledger data into clear reports for management and
-          audit committees. I do most of that in Excel and Power BI today, and I'm building my SQL
-          and Python (Pandas) skills through my MSc at Gisma University of Applied Sciences in Berlin.
-        </p>
-        <p>
-          I'm looking for finance data, BI and fraud analytics roles where accounting depth and
-          analytics are both part of the job.
-        </p>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         EXPERIENCE (timeline)
-         Copy one <li class="timeline-item"> block to add a role.
-         Newest role goes first.
-         ============================================================ -->
-    <section class="section section-alt" id="experience">
-      <div class="container narrow">
-        <h2>Experience</h2>
-        <ol class="timeline">
-
-          <!-- EquipTrace -->
-          <li class="timeline-item">
-            <p class="dates">Oct 2026 – present</p>
-            <h3>Founder &amp; CEO · EquipTrace</h3>
-            <p class="org">Early-stage SaaS for event management and equipment tracking</p>
-            <ul>
-              <li>Built the product vision and business model, and translated operational problems of event and production businesses into product requirements.</li>
-              <li>Ran product demonstrations and customer discovery with prospective clients, and used their feedback to shape features and pricing.</li>
-            </ul>
-          </li>
-
-          <!-- Brian Forensics: Audit Manager -->
-          <li class="timeline-item">
-            <p class="dates">Feb 2026 – Oct 2026 · ad-hoc contractor since Oct 2026</p>
-            <h3>Audit Manager · Brian Forensics LLP</h3>
-            <p class="org">Forensic and audit firm, Nairobi</p>
-            <ul>
-              <li>Led 8 full-cycle statutory audits across 5 sectors with an engagement team of 6, from audit strategy and budgets to final reports.</li>
-              <li>Ran fraud risk assessments and oversaw forensic investigations into fraud, embezzlement and bribery, reporting to management, audit committees and legal counsel.</li>
-              <li>Reconstructed financial records from emails and messages on an engagement where the accounting records had reportedly been destroyed.</li>
-            </ul>
-          </li>
-
-          <!-- Brian Forensics: part-time forensic contractor
-               (id="forensic" is where the Forensic Analytics tile jumps to) -->
-          <li class="timeline-item" id="forensic">
-            <p class="dates">Nov 2023 – Jan 2026</p>
-            <h3>Forensic Contractor (part-time) · Brian Forensics LLP</h3>
-            <p class="org">Client names are confidential; engagements are described by sector</p>
-            <ul>
-              <li>Healthcare institution: identified KES 27M+ in questionable expenditure, including KES 16.2M in suspected fraudulent spend.</li>
-              <li>SACCO: identified KES 4.1M in fictitious receivables and 27,718 missing general-ledger entries.</li>
-              <li>Bank treasury &amp; FX: uncovered unauthorised commission reversals and undocumented FX transactions. Also reviewed an international NGO's funds from 7 donors against programme mandates.</li>
-            </ul>
-          </li>
-
-          <!-- Discmen -->
-          <li class="timeline-item">
-            <p class="dates">Nov 2023 – Feb 2026</p>
-            <h3>Accountant &amp; Operations Support · Discmen Entertainment</h3>
-            <p class="org">Events and entertainment, Kenya</p>
-            <ul>
-              <li>Moved the company from fully manual bookkeeping to QuickBooks and ran the finance function end to end.</li>
-              <li>Introduced fuel cards to control fuel spending and make usage accountable.</li>
-              <li>Prepared budgets, forecasts, monthly management accounts and bank reconciliations, and managed tax compliance.</li>
-            </ul>
-          </li>
-
-          <!-- FACTS Africa -->
-          <li class="timeline-item">
-            <p class="dates">Jan 2023 – Aug 2023</p>
-            <h3>Finance &amp; Operations Officer · FACTS Africa</h3>
-            <p class="org">NGO, Kenya</p>
-            <ul>
-              <li>Prepared monthly, quarterly and annual financial reports, and reconciled operational and accounting systems mid-month and at month-end.</li>
-              <li>Monitored budgets and costs, managed statutory payments and prepared for audits.</li>
-            </ul>
-          </li>
-
-          <!-- Wingubox -->
-          <li class="timeline-item">
-            <p class="dates">May 2019 – Dec 2022</p>
-            <h3>Head of Business Development &amp; Accountant · Wingubox Limited</h3>
-            <p class="org">Technology company, Kenya</p>
-            <ul>
-              <li>Set up the company's financial policies, budgets and internal controls from scratch as sole accountant.</li>
-              <li>Closed an HR management software deal worth over KES 2M.</li>
-              <li>Worked with the lead developer to improve the company's accounting software, including bank reconciliation and tax reporting features.</li>
-            </ul>
-          </li>
-
-          <!-- Earlier roles -->
-          <li class="timeline-item timeline-earlier">
-            <p class="dates">2018 – 2019</p>
-            <h3>Earlier roles</h3>
-            <p class="org">Credit Control Assistant, Okash (digital lending) · Finance &amp; Operations Intern, Kenya Airports Authority</p>
-          </li>
-
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SKILLS
-         Three groups. Levels in the data group are your own honest
-         self-assessment: update them as you progress.
-         ============================================================ -->
-    <section class="section" id="skills">
+    <section class="section cream" id="about">
       <div class="container">
-        <h2>Skills</h2>
-        <div class="card-grid three">
+        <div class="about-grid">
+          <div class="about-story">
+            <p class="kicker">About</p>
+            <h2>From ledgers to investigations to data</h2>
+            <p>
+              I started in accounting: running finance functions, reconciling ledgers, preparing management
+              accounts and keeping businesses tax-compliant. Audit and forensic work followed. At Brian Forensics
+              LLP I led eight statutory audits as Audit Manager and worked on investigations for banks, SACCOs,
+              NGOs, healthcare and manufacturing clients, often tracing money through incomplete records.
+            </p>
+            <p>
+              That work kept bringing me back to the same point: the answers were in the data, but finding them
+              by hand was slow. On one engagement I used Python to clean and match bank and general-ledger data,
+              narrowing a large set of transactions down to the ones that needed investigating.
+            </p>
+            <p>
+              That's why I'm now in Berlin, studying data science at Gisma University of Applied Sciences and
+              building my SQL, Python and Power BI skills on top of my accounting and forensic foundation.
+            </p>
 
-          <div class="card">
+            <ul class="focus-areas">
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 6a2.5 2.5 0 0 0 5 0zM20 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/></svg>
+                <span>Accounting &amp; Audit</span>
+              </li>
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></svg>
+                <span>Forensic Investigation</span>
+              </li>
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 20V11M11 20V5M17 20v-7M2 20h20"/></svg>
+                <span>Data Analytics</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="about-facts">
+            <div class="fact-block">
+              <h3>Education</h3>
+              <ul>
+                <li><strong>MSc Data Science, AI and Digital Business</strong><span>Gisma University of Applied Sciences, Berlin · Oct 2026 – Oct 2027 (in progress)</span></li>
+                <li><strong>MCom Forensic Accounting</strong><span>Strathmore University, Kenya · 2020 – 2024</span></li>
+                <li><strong>Bachelor of Commerce (Accounting)</strong><span>University of Nairobi · 2015 – 2018 · Second Class Upper</span></li>
+              </ul>
+            </div>
+            <div class="fact-block">
+              <h3>Qualifications</h3>
+              <ul>
+                <li><strong>CPA (K), Certified Public Accountant</strong><span>KASNEB, Kenya · Qualified 2025</span></li>
+                <li><strong>Certified Fraud Examiner (CFE)</strong><span>ACFE · In progress, target 2028</span></li>
+                <li><strong>Data Science Programme</strong><span>ALX, Kenya · 2023 – 2024</span></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Skills: listed without levels -->
+        <div class="skills-grid">
+          <div>
             <h3>Finance, audit &amp; forensic</h3>
-            <ul class="tag-list">
-              <li>Statutory &amp; forensic audit</li>
-              <li>Fraud risk assessment</li>
-              <li>Forensic investigations</li>
-              <li>GL &amp; transaction analysis</li>
-              <li>Fund-flow reconstruction</li>
-              <li>Internal controls</li>
-              <li>Financial reporting</li>
-              <li>Budgeting &amp; variance analysis</li>
-              <li>Bank reconciliations</li>
-              <li>Tax compliance</li>
-              <li>Litigation support</li>
-              <li>IFRS · ISA · IPSAS/IAS</li>
+            <ul class="tags">
+              <li>Statutory &amp; forensic audit</li><li>Fraud risk assessment</li><li>Forensic investigations</li>
+              <li>GL &amp; transaction analysis</li><li>Fund-flow reconstruction</li><li>Internal controls</li>
+              <li>Financial reporting</li><li>Budgeting &amp; variance analysis</li><li>Bank reconciliations</li>
+              <li>Tax compliance</li><li>Litigation support</li><li>IFRS · ISA · IPSAS/IAS</li>
             </ul>
           </div>
-
-          <div class="card">
+          <div>
             <h3>Data &amp; analytics</h3>
-            <dl class="levels">
-              <div><dt>Excel</dt><dd>Expert</dd></div>
-              <div><dt>Power BI</dt><dd>Advanced</dd></div>
-              <div><dt>Power Query</dt><dd>Upper intermediate</dd></div>
-              <div><dt>SQL</dt><dd>Beginner</dd></div>
-              <div><dt>Python</dt><dd>Beginner</dd></div>
-              <div><dt>Pandas</dt><dd>Beginner</dd></div>
-            </dl>
-            <p class="small">Learning through my MSc: NumPy, Matplotlib, SciPy, scikit-learn, Statsmodels, SQLAlchemy, MySQL Workbench, Jupyter.</p>
+            <ul class="tags">
+              <li>Excel</li><li>Power BI</li><li>Power Query</li><li>SQL</li><li>Python</li><li>Pandas</li>
+            </ul>
+            <p class="note">Learning through my MSc: NumPy, Matplotlib, SciPy, scikit-learn, Statsmodels, SQLAlchemy, MySQL Workbench, Jupyter.</p>
           </div>
-
-          <div class="card">
-            <h3>Tools &amp; systems</h3>
-            <ul class="tag-list">
-              <li>QuickBooks</li>
-              <li>Xero</li>
-              <li>Sage</li>
-              <li>Zoho</li>
-              <li>Pastel</li>
-              <li>Exact</li>
-              <li>Odoo</li>
-              <li>SAP</li>
-              <li>Audtech</li>
-              <li>Asana</li>
-              <li>Slack</li>
+          <div>
+            <h3>Systems</h3>
+            <ul class="tags">
+              <li>QuickBooks</li><li>Xero</li><li>Sage</li><li>Zoho</li><li>Pastel</li><li>Exact</li><li>Odoo</li><li>SAP</li><li>Audtech</li>
             </ul>
           </div>
-
+          <div>
+            <h3>Looking for</h3>
+            <p>Finance data and BI, fraud and risk analytics, and finance or audit roles where accounting depth and analytics are both part of the job.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         EDUCATION & CERTIFICATIONS
+         EXPERIENCE
+         Each role is a <details> card: the <summary> is always
+         visible, the rest opens on click. Add "open" to a <details>
+         tag to show it expanded by default. Newest first.
          ============================================================ -->
-    <section class="section section-alt" id="education">
-      <div class="container">
-        <h2>Education &amp; certifications</h2>
-        <div class="card-grid two">
+    <section class="section" id="experience">
+      <div class="container narrow">
+        <p class="kicker">Experience</p>
+        <h2>Where I've worked</h2>
 
-          <div class="card">
-            <h3>Education</h3>
-            <ul class="plain-list">
-              <li><strong>MSc Data Science, AI and Digital Business</strong><br>Gisma University of Applied Sciences, Berlin · Oct 2026 – Oct 2027 (in progress)</li>
-              <li><strong>MCom Forensic Accounting</strong><br>Strathmore University, Kenya · 2020 – 2024</li>
-              <li><strong>Bachelor of Commerce, Accounting</strong><br>University of Nairobi · 2015 – 2018 · Second Class Upper</li>
-            </ul>
-          </div>
+        <div class="timeline">
 
-          <div class="card">
-            <h3>Certifications</h3>
-            <ul class="plain-list">
-              <li><strong>CPA (K), Certified Public Accountant</strong><br>KASNEB, Kenya · Qualified 2025</li>
-              <li><strong>Certified Fraud Examiner (CFE)</strong><br>ACFE · In progress, target 2028</li>
-              <li><strong>Data Science Programme</strong><br>ALX, Kenya · 2023 – 2024 · Applied statistics, Python, analytics</li>
-            </ul>
+          <!-- Brian Forensics -->
+          <details class="role" open>
+            <summary>
+              <span class="role-title">Brian Forensics LLP</span>
+              <span class="role-meta">Audit Manager · Forensic Contractor &nbsp;|&nbsp; Nov 2023 – present</span>
+            </summary>
+            <div class="role-body">
+              <p class="role-intro">Forensic and audit firm in Nairobi. Three arrangements: part-time forensic contractor (Nov 2023 – Jan 2026), Audit Manager (Feb – Oct 2026), and ad-hoc contractor on selected projects since Oct 2026.</p>
+              <h4>As Audit Manager <span>Feb 2026 – Oct 2026</span></h4>
+              <ul>
+                <li>Led 8 full-cycle statutory audits across 5 sectors with an engagement team of 6, from audit strategy and budgets to final reports.</li>
+                <li>Ran fraud risk assessments and oversaw investigations into fraud, embezzlement and bribery, reporting to management, audit committees and legal counsel.</li>
+                <li>Reconstructed financial transactions from emails, messages and other alternative evidence on an engagement where the accounting records had reportedly been destroyed.</li>
+              </ul>
+              <h4>As forensic contractor <span>Nov 2023 – Jan 2026 · clients confidential, described by sector</span></h4>
+              <ul>
+                <li><strong>Healthcare institution:</strong> identified KES 27M+ in questionable expenditure, including KES 16.2M in suspected fraudulent spend.</li>
+                <li><strong>SACCO:</strong> identified KES 4.1M in fictitious receivables and 27,718 missing general-ledger entries.</li>
+                <li><strong>Bank treasury &amp; FX:</strong> uncovered unauthorised commission reversals and undocumented FX transactions.</li>
+                <li><strong>International NGO:</strong> reviewed funds from 7 donors against programme mandates.</li>
+              </ul>
+              <ul class="tags tags-small"><li>Audtech</li><li>Excel</li><li>Power BI</li><li>Python</li><li>IFRS</li><li>ISA</li></ul>
+            </div>
+          </details>
+
+          <!-- Discmen -->
+          <details class="role">
+            <summary>
+              <span class="role-title">Discmen Entertainment</span>
+              <span class="role-meta">Accountant &amp; Operations Support &nbsp;|&nbsp; Nov 2023 – Feb 2026</span>
+            </summary>
+            <div class="role-body">
+              <ul>
+                <li>Moved the company from fully manual accounting to QuickBooks and ran the finance function end to end.</li>
+                <li>Introduced fuel cards to control fuel spending and make usage accountable.</li>
+                <li>Prepared budgets, forecasts, monthly management accounts and bank reconciliations; managed PAYE and statutory compliance.</li>
+              </ul>
+              <ul class="tags tags-small"><li>QuickBooks</li><li>Excel</li></ul>
+            </div>
+          </details>
+
+          <!-- FACTS Africa -->
+          <details class="role">
+            <summary>
+              <span class="role-title">FACTS Africa</span>
+              <span class="role-meta">Finance &amp; Operations Officer &nbsp;|&nbsp; Jan 2023 – Aug 2023</span>
+            </summary>
+            <div class="role-body">
+              <ul>
+                <li>Prepared monthly, quarterly and annual financial reports in line with reporting calendars.</li>
+                <li>Reconciled operational and accounting systems mid-month and at month-end.</li>
+                <li>Managed statutory payments, supported budget monitoring and cost control, and prepared for audits.</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Wingubox -->
+          <details class="role">
+            <summary>
+              <span class="role-title">Wingubox Limited</span>
+              <span class="role-meta">Head of Business Development &amp; Accountant &nbsp;|&nbsp; May 2019 – Dec 2022</span>
+            </summary>
+            <div class="role-body">
+              <ul>
+                <li>Set up the company's financial policies, budgets and internal controls from scratch as sole accountant.</li>
+                <li>Closed an HR management software deal worth over KES 2M.</li>
+                <li>Worked with the lead developer to improve the company's accounting software, including bank reconciliation and tax reporting features.</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Earlier roles -->
+          <div class="role role-earlier">
+            <span class="role-title">Earlier</span>
+            <span class="role-meta">Credit Control Assistant, Okash (digital lending), Jan – Apr 2019 · Finance &amp; Operations Intern, Kenya Airports Authority, Jul – Sep 2018</span>
           </div>
 
         </div>
@@ -325,38 +312,108 @@
 
     <!-- ============================================================
          DATA PROJECTS
-         "In progress" / "coming soon" cards. When a
-         project is ready: change the label, update the text and
-         add a link to its GitHub repo.
+         Status labels: status-progress = In progress,
+         status-planned = Planned, status-done = Completed.
+         When a project is finished: change the label, fill in
+         Findings / Implications / Limitations, and add the GitHub
+         link where the "publish-note" paragraph is.
          ============================================================ -->
-    <section class="section" id="projects">
+    <section class="section cream" id="projects">
       <div class="container">
-        <h2>Data projects</h2>
+        <div class="section-head">
+          <div>
+            <p class="kicker">Data projects</p>
+            <h2>Finance problems, worked with data</h2>
+          </div>
+          <p class="section-lede">Independent projects that apply analytics to problems I met in audit and forensic work. None is finished yet, so each card shows what it will cover. Results and code will be added as each one is completed.</p>
+        </div>
 
-        <div class="card-grid two projects-grid">
+        <div class="project-grid">
 
-          <article class="card">
-            <p class="label label-progress">In progress</p>
-            <h3>Bank-to-GL reconciliation in Python</h3>
-            <p>A public version of the approach I used on a forensic engagement: cleaning and standardising bank and general-ledger data in Pandas, then narrowing thousands of transactions down to a short list of unmatched items to investigate.</p>
+          <!-- Project 1 -->
+          <article class="project">
+            <img src="images/project-data.svg" alt="" width="640" height="360" loading="lazy">
+            <div class="project-body">
+              <p class="status status-progress">In progress</p>
+              <h3>Bank-to-GL reconciliation in Python</h3>
+              <p>A repeatable workflow that cleans bank and general-ledger data, matches transactions and returns a short list of unmatched items to investigate.</p>
+              <ul class="tags tags-small"><li>Python</li><li>Pandas</li><li>Jupyter</li></ul>
+              <details class="case">
+                <summary>Case study outline</summary>
+                <dl>
+                  <dt>Business problem</dt><dd>Matching bank transactions to the general ledger by hand is slow at volume, and unmatched items can hide errors or irregularities.</dd>
+                  <dt>Objective</dt><dd>Reduce a full transaction population to the items that genuinely need review.</dd>
+                  <dt>Dataset</dt><dd>Synthetic bank and GL data modelled on real engagement work. Client data stays confidential.</dd>
+                  <dt>Method</dt><dd>Standardise dates, amounts and references; match exactly first, then within amount and date tolerances; flag unmatched and duplicate items.</dd>
+                  <dt>Background</dt><dd>Based on an approach I used on a forensic engagement.</dd>
+                </dl>
+                <p class="publish-note">Findings, business implications, limitations and the GitHub link will be added when the project is complete.</p>
+              </details>
+            </div>
           </article>
 
-          <article class="card">
-            <p class="label label-progress">In progress</p>
-            <h3>Accounts payable fraud indicators</h3>
-            <p>A Python project that flags possible duplicate payments, unusual supplier relationships and suspicious transaction patterns, to support audit planning and fraud risk assessment. Flags are leads for review, not proof of fraud.</p>
+          <!-- Project 2 -->
+          <article class="project">
+            <img src="images/project-forensic.svg" alt="" width="640" height="360" loading="lazy">
+            <div class="project-body">
+              <p class="status status-progress">In progress</p>
+              <h3>Accounts payable fraud indicators</h3>
+              <p>Tests that flag possible duplicate invoices, suspicious supplier relationships and unusual payment patterns, to help auditors decide where to look first.</p>
+              <ul class="tags tags-small"><li>Python</li><li>SQL</li><li>Fraud analytics</li></ul>
+              <details class="case">
+                <summary>Case study outline</summary>
+                <dl>
+                  <dt>Business problem</dt><dd>Accounts payable is a common route for fraud: duplicate payments, fictitious suppliers and payments split to stay under approval limits.</dd>
+                  <dt>Objective</dt><dd>Build risk indicators that support audit planning, fraud risk assessment and investigation.</dd>
+                  <dt>Dataset</dt><dd>Synthetic invoice, supplier, payment and approval data.</dd>
+                  <dt>Method</dt><dd>Duplicate-invoice tests, supplier master checks, unusual payment patterns, and payments clustered just below approval thresholds.</dd>
+                  <dt>Note</dt><dd>A flag is a lead for review, not proof of fraud.</dd>
+                </dl>
+                <p class="publish-note">Findings, business implications, limitations and the GitHub link will be added when the project is complete.</p>
+              </details>
+            </div>
           </article>
 
-          <article class="card">
-            <p class="label label-soon">Coming soon</p>
-            <h3>Power BI fraud dashboard</h3>
-            <p>An interactive dashboard that brings fraud risk indicators from transaction data into one view for audit and finance teams.</p>
+          <!-- Project 3 -->
+          <article class="project">
+            <img src="images/project-finance.svg" alt="" width="640" height="360" loading="lazy">
+            <div class="project-body">
+              <p class="status status-planned">Planned</p>
+              <h3>Financial analytics dashboard</h3>
+              <p>A Power BI dashboard covering financial performance, budget versus actual, revenue and expenditure trends, and core KPIs for management.</p>
+              <ul class="tags tags-small"><li>Power BI</li><li>Power Query</li><li>Reporting</li></ul>
+              <details class="case">
+                <summary>Case study outline</summary>
+                <dl>
+                  <dt>Business problem</dt><dd>Management packs often arrive as static tables that make trends and overspends hard to see.</dd>
+                  <dt>Objective</dt><dd>One interactive view that answers the questions a finance team gets asked every month.</dd>
+                  <dt>Dataset</dt><dd>Public or synthetic financial data.</dd>
+                  <dt>Method</dt><dd>Model the data in Power Query, then build budget-vs-actual, trend and KPI views.</dd>
+                </dl>
+                <p class="publish-note">Findings, business implications, limitations and the dashboard link will be added when the project is complete.</p>
+              </details>
+            </div>
           </article>
 
-          <article class="card">
-            <p class="label label-soon">Coming soon</p>
-            <h3>SQL financial analysis</h3>
-            <p>A SQL project analysing a financial dataset, from data modelling to queries that answer reporting and control questions.</p>
+          <!-- Project 4 -->
+          <article class="project">
+            <img src="images/project-sql.svg" alt="" width="640" height="360" loading="lazy">
+            <div class="project-body">
+              <p class="status status-planned">Planned</p>
+              <h3>SQL financial analysis</h3>
+              <p>Queries that extract, clean and analyse a financial dataset to answer practical business questions.</p>
+              <ul class="tags tags-small"><li>SQL</li><li>MySQL Workbench</li></ul>
+              <details class="case">
+                <summary>Case study outline</summary>
+                <dl>
+                  <dt>Business problem</dt><dd>Finance questions are often answered in spreadsheets when the data already sits in a database.</dd>
+                  <dt>Objective</dt><dd>Show how SQL answers questions such as overspending cost centres, receivables ageing and spend by supplier.</dd>
+                  <dt>Dataset</dt><dd>Public or synthetic financial data.</dd>
+                  <dt>Method</dt><dd>Data extraction and cleaning in SQL, followed by analysis queries for each business question.</dd>
+                </dl>
+                <p class="publish-note">Findings, business implications, limitations and the GitHub link will be added when the project is complete.</p>
+              </details>
+            </div>
           </article>
 
         </div>
@@ -364,115 +421,127 @@
     </section>
 
     <!-- ============================================================
-         VENTURES (Entrepreneurship tile jumps here)
-         EquipTrace case study, then "Other projects" with Social Lab.
-         SOCIAL LAB PHOTOS live in images/social-lab/. To add one,
-         upload it there and copy a whole <figure> ... </figure> block,
-         changing the src="", the alt="" (a short description) and the
-         caption. Rows hold 3 photos on desktop, so 3, 6 or 9 look best.
+         VENTURES
+         EquipTrace image: replace images/equiptrace.svg with a real
+         screenshot when you have one (keep about 8:5 landscape).
+         Social Lab photos live in images/social-lab/.
          ============================================================ -->
-    <section class="section section-alt" id="ventures">
+    <section class="section dark" id="ventures">
       <div class="container">
-        <h2>Ventures</h2>
+        <p class="kicker kicker-light">Ventures</p>
+        <h2>Building things of my own</h2>
 
-        <!-- EquipTrace case study -->
-        <article class="card case-study">
-          <p class="label">Case study</p>
-          <h3>EquipTrace: equipment tracking for event businesses</h3>
-          <div class="case-grid">
-            <div>
-              <h4>Problem</h4>
-              <p>Event and production businesses manage a lot of equipment across many jobs. Keeping track of what they own, where it is and what's available is a day-to-day operational challenge.</p>
-            </div>
-            <div>
-              <h4>What I did</h4>
-              <p>Defined the product vision and requirements, shaped features, user management and workflows, built the business model and pricing, and ran demos with prospective customers.</p>
-            </div>
-            <div>
-              <h4>Where it stands</h4>
-              <p>A working product, now in customer validation. The main lesson so far: product development and market validation need to happen together, not one after the other.</p>
-            </div>
+        <!-- EquipTrace -->
+        <article class="venture">
+          <div class="venture-media">
+            <img src="images/equiptrace.svg" alt="Illustration of an equipment tracking dashboard" width="800" height="500" loading="lazy">
+          </div>
+          <div class="venture-text">
+            <p class="venture-label">Founder &amp; CEO · Oct 2026 – present</p>
+            <h3>EquipTrace</h3>
+            <p class="venture-lede">An early-stage SaaS platform for event management and equipment tracking.</p>
+            <dl class="venture-facts">
+              <dt>The problem</dt>
+              <dd>Event and production businesses manage a lot of equipment across many jobs. Knowing what they own, where it is and what's available is a day-to-day operational challenge.</dd>
+              <dt>The product</dt>
+              <dd>A working platform covering equipment tracking, event management, equipment booking, user management and operational workflows.</dd>
+              <dt>My role</dt>
+              <dd>Product vision and strategy, translating customer problems into requirements, feature prioritisation, the business model and pricing, and customer discovery through product demonstrations.</dd>
+              <dt>Where it stands</dt>
+              <dd>The product works and has been demonstrated to prospective customers. It is in early market validation and not yet generating revenue. The main lesson so far: product development and market validation need to happen together.</dd>
+            </dl>
           </div>
         </article>
-
-        <h3 class="subheading">Other projects</h3>
 
         <!-- Social Lab -->
-        <article class="card">
-          <p class="label">Experiential events</p>
-          <h3>Social Lab</h3>
-          <p>
-            I help develop experiential event concepts built around interactive activities,
-            storytelling, games, strategy, roleplay and problem-solving. Events so far include a
-            Murder Mystery Night and the Echelon Investor Experience.
-          </p>
-          <h4 class="gallery-title">Murder Mystery Night</h4>
-          <div class="gallery">
-            <figure>
-              <img class="pos-top" src="images/social-lab/murder-mystery-dinner.jpg" alt="Dinner room dressed as a crime scene, with guests reading case files at candlelit tables" width="900" height="1200" loading="lazy">
-              <figcaption>The dinner room, set as a crime scene</figcaption>
-            </figure>
-            <figure>
-              <img src="images/social-lab/murder-mystery-suspects.jpg" alt="Guests in costume holding suspect cards in front of a Wanted poster" width="1200" height="900" loading="lazy">
-              <figcaption>Suspects line up with their character cards</figcaption>
-            </figure>
-            <figure>
-              <img class="pos-face" src="images/social-lab/murder-mystery-mugshot-wall.jpg" alt="Three guests at the mugshot wall holding The Mastermind and The Witness cards" width="900" height="1200" loading="lazy">
-              <figcaption>"The Mastermind" and "The Witness" at the mugshot wall</figcaption>
-            </figure>
-            <figure>
-              <img src="images/social-lab/murder-mystery-group-1.jpg" alt="Large group of guests in character at the mugshot wall" width="1200" height="900" loading="lazy">
-              <figcaption>Guests in character</figcaption>
-            </figure>
-            <figure>
-              <img src="images/social-lab/murder-mystery-guests.jpg" alt="Group of guests smiling in front of the Wanted by Police backdrop" width="1200" height="900" loading="lazy">
-              <figcaption>The mugshot wall</figcaption>
-            </figure>
-            <figure>
-              <img src="images/social-lab/murder-mystery-group-2.jpg" alt="Guests posing with suspect cards after the game" width="1200" height="900" loading="lazy">
-              <figcaption>After the game</figcaption>
-            </figure>
+        <article class="venture venture-social">
+          <div class="venture-text">
+            <p class="venture-label">Co-founder</p>
+            <h3>Social Lab</h3>
+            <p class="venture-lede">Experiential events built around interactive activities, storytelling, games, strategy, roleplay and problem-solving.</p>
+            <p>As co-founder I help develop the event concepts and design the guest experience. We ran two events, in May and July.</p>
           </div>
 
-          <h4 class="gallery-title">Echelon Investor Experience</h4>
-          <div class="gallery gallery-portrait">
-            <figure>
-              <img src="images/social-lab/echelon-1.jpg" alt="Guests gathered around a table in a lounge, discussing their game materials" width="720" height="1280" loading="lazy">
-              <figcaption>Guests work through the game together</figcaption>
-            </figure>
-            <figure>
-              <img src="images/social-lab/echelon-2.jpg" alt="Guests laughing while reviewing papers around a low table" width="720" height="1280" loading="lazy">
-              <figcaption>Comparing notes</figcaption>
-            </figure>
-            <figure>
-              <img src="images/social-lab/echelon-3.jpg" alt="Guest reading from a sheet of paper as others listen" width="720" height="1280" loading="lazy">
-              <figcaption>Reading the game materials aloud</figcaption>
-            </figure>
+          <div class="event">
+            <h4>Murder Mystery Night</h4>
+            <p>Guests arrived in character, took suspect cards at the mugshot wall and worked through case files over dinner in a room dressed as a crime scene.</p>
+            <div class="gallery">
+              <figure><img class="pos-top" src="images/social-lab/murder-mystery-dinner.jpg" alt="Dinner room dressed as a crime scene, with guests reading case files at candlelit tables" width="900" height="1200" loading="lazy"><figcaption>The dinner room, set as a crime scene</figcaption></figure>
+              <figure><img src="images/social-lab/murder-mystery-suspects.jpg" alt="Guests in costume holding suspect cards in front of a Wanted poster" width="1200" height="900" loading="lazy"><figcaption>Suspects with their character cards</figcaption></figure>
+              <figure><img class="pos-face" src="images/social-lab/murder-mystery-mugshot-wall.jpg" alt="Three guests at the mugshot wall holding The Mastermind and The Witness cards" width="900" height="1200" loading="lazy"><figcaption>"The Mastermind" and "The Witness"</figcaption></figure>
+              <figure><img src="images/social-lab/murder-mystery-group-1.jpg" alt="Large group of guests in character at the mugshot wall" width="1200" height="900" loading="lazy"><figcaption>Guests in character</figcaption></figure>
+              <figure><img src="images/social-lab/murder-mystery-guests.jpg" alt="Group of guests smiling in front of the Wanted by Police backdrop" width="1200" height="900" loading="lazy"><figcaption>The mugshot wall</figcaption></figure>
+              <figure><img src="images/social-lab/murder-mystery-group-2.jpg" alt="Guests posing with suspect cards after the game" width="1200" height="900" loading="lazy"><figcaption>After the game</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="event">
+            <h4>Echelon Investor Experience</h4>
+            <p>An investor-themed experience in which guests worked through the game in small groups.</p>
+            <div class="gallery gallery-portrait">
+              <figure><img src="images/social-lab/echelon-1.jpg" alt="Guests gathered around a table in a lounge, discussing their game materials" width="720" height="1280" loading="lazy"><figcaption>Working through the game together</figcaption></figure>
+              <figure><img src="images/social-lab/echelon-2.jpg" alt="Guests laughing while reviewing papers around a low table" width="720" height="1280" loading="lazy"><figcaption>Comparing notes</figcaption></figure>
+              <figure><img src="images/social-lab/echelon-3.jpg" alt="Guest reading from a sheet of paper as others listen" width="720" height="1280" loading="lazy"><figcaption>Reading the game materials aloud</figcaption></figure>
+            </div>
           </div>
         </article>
+      </div>
+    </section>
 
+    <!-- ============================================================
+         WRITING & INSIGHTS
+         These are UPCOMING topics, not published articles.
+         To publish one: change its label to
+         <p class="status status-done">Published · Month Year</p>
+         and wrap the title in a link to the article
+         (e.g. a LinkedIn article or writing/article-name.html).
+         ============================================================ -->
+    <section class="section cream" id="writing">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Writing &amp; insights</p>
+            <h2>Notes from audit, fraud and data</h2>
+          </div>
+          <p class="section-lede">Short articles I'm planning, based on what I've learned in practice. Nothing is published yet.</p>
+        </div>
+        <ul class="writing-list">
+          <li><p class="status status-planned">Upcoming</p><h3>Internal controls in small businesses: where they usually break</h3></li>
+          <li><p class="status status-planned">Upcoming</p><h3>What a forensic review looks for in the general ledger</h3></li>
+          <li><p class="status status-planned">Upcoming</p><h3>Using data analytics to detect fraud in accounts payable</h3></li>
+          <li><p class="status status-planned">Upcoming</p><h3>The role of technology in audit</h3></li>
+          <li><p class="status status-planned">Upcoming</p><h3>Lessons from building EquipTrace</h3></li>
+          <li><p class="status status-planned">Upcoming</p><h3>Turning financial data into business decisions</h3></li>
+        </ul>
       </div>
     </section>
 
     <!-- ============================================================
          CONTACT
          ============================================================ -->
-    <section class="section" id="contact">
-      <div class="container narrow center">
-        <h2>Contact</h2>
-        <p>The quickest way to reach me is by email or LinkedIn.</p>
-        <div class="buttons center">
-          <a class="btn btn-primary" href="mailto:lucywamboi80@gmail.com">lucywamboi80@gmail.com</a>
-          <a class="btn" href="https://www.linkedin.com/in/lucy-wamboi-forensicaccountant/" target="_blank" rel="noopener">LinkedIn</a>
+    <section class="section dark contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="kicker kicker-light">Contact</p>
+          <h2>Let's talk</h2>
+          <p class="contact-lede">I'm open to roles in finance analytics, forensic accounting, audit and data, and to collaborations on fraud and finance data projects.</p>
+          <a class="btn btn-gold" href="mailto:lucywamboi80@gmail.com">Email me <span aria-hidden="true">→</span></a>
         </div>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:lucywamboi80@gmail.com">lucywamboi80@gmail.com</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/lucy-wamboi-forensicaccountant/" target="_blank" rel="noopener">lucy-wamboi-forensicaccountant</a></li>
+          <li><span>Location</span>Berlin, Germany</li>
+          <li><span>CV</span><a href="cv/Lucy-Wamboi-CV.pdf" download>Download PDF</a></li>
+        </ul>
       </div>
     </section>
 
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>© 2026 Lucy Anita Wamboi</p>
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Lucy Anita Wamboi</p>
+      <p><a href="#top">Back to top ↑</a></p>
     </div>
   </footer>
 

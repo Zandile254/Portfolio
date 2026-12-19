@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustration of a code editor next to a chart">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b47"/><stop offset="1" stop-color="#14213d"/></linearGradient></defs>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123b33"/><stop offset="1" stop-color="#0B1F1B"/></linearGradient></defs>
   <rect width="640" height="360" fill="url(#g)"/>
   <!-- editor -->
   <rect x="40" y="44" width="340" height="272" rx="10" fill="#0f172a"/>
-  <rect x="40" y="44" width="340" height="30" rx="10" fill="#1e293b"/><rect x="40" y="62" width="340" height="12" fill="#1e293b"/>
+  <rect x="40" y="44" width="340" height="30" rx="10" fill="#15352e"/><rect x="40" y="62" width="340" height="12" fill="#15352e"/>
   <circle cx="60" cy="59" r="5" fill="#ef4444"/><circle cx="78" cy="59" r="5" fill="#f59e0b"/><circle cx="96" cy="59" r="5" fill="#22c55e"/>
   <g>
     <rect x="62" y="96" width="50" height="9" rx="3" fill="#c084fc"/><rect x="118" y="96" width="70" height="9" rx="3" fill="#e2e8f0"/><rect x="194" y="96" width="40" height="9" rx="3" fill="#c084fc"/><rect x="240" y="96" width="30" height="9" rx="3" fill="#e2e8f0"/>
-    <rect x="62" y="120" width="60" height="9" rx="3" fill="#e2e8f0"/><rect x="128" y="120" width="20" height="9" rx="3" fill="#94a3b8"/><rect x="154" y="120" width="110" height="9" rx="3" fill="#5eead4"/>
+    <rect x="62" y="120" width="60" height="9" rx="3" fill="#e2e8f0"/><rect x="128" y="120" width="20" height="9" rx="3" fill="#94a3b8"/><rect x="154" y="120" width="110" height="9" rx="3" fill="#D4AF37"/>
     <rect x="62" y="144" width="80" height="9" rx="3" fill="#e2e8f0"/><rect x="148" y="144" width="20" height="9" rx="3" fill="#94a3b8"/><rect x="174" y="144" width="90" height="9" rx="3" fill="#fbbf24"/>
-    <rect x="82" y="168" width="70" height="9" rx="3" fill="#60a5fa"/><rect x="158" y="168" width="120" height="9" rx="3" fill="#5eead4"/>
+    <rect x="82" y="168" width="70" height="9" rx="3" fill="#60a5fa"/><rect x="158" y="168" width="120" height="9" rx="3" fill="#D4AF37"/>
     <rect x="82" y="192" width="50" height="9" rx="3" fill="#60a5fa"/><rect x="138" y="192" width="90" height="9" rx="3" fill="#e2e8f0"/>
     <rect x="62" y="216" width="100" height="9" rx="3" fill="#e2e8f0"/><rect x="168" y="216" width="60" height="9" rx="3" fill="#fbbf24"/>
     <rect x="62" y="240" width="40" height="9" rx="3" fill="#c084fc"/><rect x="108" y="240" width="140" height="9" rx="3" fill="#e2e8f0"/>
-    <rect x="62" y="264" width="12" height="16" fill="#5eead4"/>
+    <rect x="62" y="264" width="12" height="16" fill="#D4AF37"/>
   </g>
   <!-- scatter / trend chart -->
   <rect x="400" y="84" width="200" height="200" rx="10" fill="#ffffff" opacity="0.08"/>
   <line x1="420" y1="262" x2="584" y2="262" stroke="#94a3b8" stroke-width="2"/><line x1="420" y1="104" x2="420" y2="262" stroke="#94a3b8" stroke-width="2"/>
-  <g fill="#5eead4"><circle cx="440" cy="236" r="5"/><circle cx="458" cy="222" r="5"/><circle cx="472" cy="228" r="5"/><circle cx="490" cy="198" r="5"/><circle cx="506" cy="204" r="5"/><circle cx="522" cy="176" r="5"/><circle cx="540" cy="168" r="5"/><circle cx="556" cy="150" r="5"/></g>
+  <g fill="#D4AF37"><circle cx="440" cy="236" r="5"/><circle cx="458" cy="222" r="5"/><circle cx="472" cy="228" r="5"/><circle cx="490" cy="198" r="5"/><circle cx="506" cy="204" r="5"/><circle cx="522" cy="176" r="5"/><circle cx="540" cy="168" r="5"/><circle cx="556" cy="150" r="5"/></g>
   <circle cx="500" cy="130" r="7" fill="#ef4444"/>
   <line x1="432" y1="244" x2="572" y2="140" stroke="#f8fafc" stroke-width="3" stroke-linecap="round"/>
 </svg>

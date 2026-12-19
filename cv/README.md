@@ -1,5 +1,5 @@
 # CV
 
-Put your CV here as `Lucy-Wamboi-CV.pdf`. The "View CV" button on the site links to that exact file name.
+`Lucy-Wamboi-CV.pdf` is the public CV linked from the site. `cv-source.html` is its editable source (see the main README, "Updating the CV").
 
-Before uploading, remove your phone number, referees and any visa or salary details: this folder is public.
+This folder is public: never include phone numbers, referee contact details, visa or salary information.

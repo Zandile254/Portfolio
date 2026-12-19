@@ -1,60 +1,59 @@
 # Portfolio
 
-Personal portfolio site of Lucy Anita Wamboi, live at **https://zandile254.github.io/Portfolio/**
+Personal portfolio of Lucy Anita Wamboi, live at **https://zandile254.github.io/Portfolio/**
 
-Plain HTML and CSS with no build step: GitHub Pages serves the files exactly as they are in this repo.
+Plain HTML, CSS and a little JavaScript. No build step: GitHub Pages serves the files exactly as they are on the `main` branch, and every change you commit goes live within a minute or two.
 
 ## Files
 
-| File | What it holds |
+| Path | What it holds |
 |---|---|
 | `index.html` | All the text on the site. Each section is marked with a comment block, e.g. `<!-- EXPERIENCE -->`. |
 | `styles.css` | Colours, fonts and layout. Colours are set once at the top under `:root`. |
-| `cv/` | Your CV PDF goes here (see below). |
-| `images/` | The four hero tile pictures, plus `images/social-lab/` for Social Lab photos. |
+| `main.js` | Mobile menu, gentle fade-ins and the footer year. The site works without it. |
+| `cv/Lucy-Wamboi-CV.pdf` | The CV behind every "Download CV" button. |
+| `cv/cv-source.html` | The editable source of that PDF. |
+| `images/` | Your photo, project illustrations, EquipTrace image, share preview (`og-image.png`) and `social-lab/` photos. |
+| `fonts/` | Self-hosted fonts (TeX Gyre Pagella for headings, Inter for text), so no Google Fonts are loaded. |
+| `404.html` | Shown for broken links. |
+| `favicon.svg` | Browser tab icon. |
 
-## Updating content
+## Editing text
 
-You can edit directly on github.com: open `index.html`, click the pencil icon, make the change, then click **Commit changes**. The live site updates within a minute or two.
+Edit directly on github.com: open `index.html`, click the pencil icon, change the words between the tags, then **Commit changes**. Write `&amp;` for `&`.
 
-- **Change text:** find the section's comment block in `index.html` and edit the words between the tags. Leave the tags (`<p>`, `<li>`, etc.) as they are.
-- **Add a job:** in the EXPERIENCE section, copy a whole `<li class="timeline-item"> … </li>` block, paste it in the right place (newest first) and change the text.
-- **Add an impact number:** in the KEY IMPACT NUMBERS section, copy one `<li> … </li>` tile.
-- **Finish a project card:** in the PROJECTS section, change the label (`In progress` / `Coming soon`) and add a link, for example:
-  `<a href="https://github.com/Zandile254/your-repo">View on GitHub</a>`
-- **Update a skill level:** in the SKILLS section, change the text inside `<dd> … </dd>`.
-- **Special characters:** write `&amp;` for `&` inside the HTML.
+- **Experience:** each role is a `<details class="role">` block. Copy one to add a role. Add `open` to the tag to show it expanded.
+- **Achievements strip:** in SELECTED ACHIEVEMENTS, copy one `<li> … </li>`.
+- **Skills:** in ABOUT, add or remove `<li>` items. No skill levels are shown, by design.
 
-## Changing pictures
+## Finishing a data project
 
-**Hero tiles** (Finance & Accounting, Forensic Analytics, Data Projects, Entrepreneurship): these are illustrations for now. To use a photo:
-1. Upload it to the `images` folder (landscape, roughly 16:9, under ~500 KB), e.g. `finance.jpg`.
-2. In the HERO section of `index.html`, change that tile's `src="images/tile-finance.svg"` to `src="images/finance.jpg"`.
+In DATA PROJECTS, for the finished project:
+1. Change `<p class="status status-progress">In progress</p>` to `<p class="status status-done">Completed</p>`.
+2. Inside its "Case study outline", add `<dt>Findings</dt><dd>…</dd>`, `<dt>Business implications</dt><dd>…</dd>` and `<dt>Limitations</dt><dd>…</dd>`.
+3. Replace the `publish-note` paragraph with a link, e.g. `<p><a href="https://github.com/Zandile254/your-repo">View on GitHub</a></p>`.
+4. Optionally swap the illustration for a real screenshot in `images/`.
 
-**Social Lab photos:**
-1. Upload your photos to `images/social-lab/`, e.g. `murder-mystery-1.jpg`.
-2. In the VENTURES section, copy a whole `<figure> … </figure>` block and change the `src="..."` to your file name, the `alt="..."` (a short description of the photo) and the caption.
-3. Rows hold 3 photos on desktop, so 3, 6 or 9 look best.
+Only describe results the project actually produced, and never use confidential client data.
 
-Only use photos you have the right to publish, and ask people before posting pictures where they can be recognised.
+## Publishing an article
 
-## Adding your CV
+In WRITING & INSIGHTS, change a topic's label to `<p class="status status-done">Published · Month Year</p>` and wrap its title in a link, e.g. `<h3><a href="https://www.linkedin.com/pulse/...">Title</a></h3>`. Leave unpublished topics marked "Upcoming".
 
-1. Name the file `Lucy-Wamboi-CV.pdf`.
-2. On github.com, open the `cv` folder → **Add file → Upload files** → drop the PDF → **Commit changes**.
+## Pictures
 
-The "View CV" button already points to `cv/Lucy-Wamboi-CV.pdf`. To use a different name, change the `href` of that button in the HERO section.
-Use a public version of the CV: no phone number, referees, salary or visa details.
+- **Your photo:** replace `images/lucy-wamboi.jpg` (portrait, roughly 5:6, under ~300 KB). Keep the same file name.
+- **EquipTrace:** the current image is an illustration. To use a real screenshot, upload it (landscape, roughly 8:5) and change `src="images/equiptrace.svg"` in VENTURES.
+- **Social Lab:** upload photos to `images/social-lab/`, then copy a `<figure> … </figure>` block and change the `src`, `alt` (a short description) and caption. Rows hold 3 photos. Remove camera/GPS data before uploading, and only post photos of people who are happy to appear online.
 
-## Turning on GitHub Pages (one time)
+## Updating the CV
 
-1. Open https://github.com/Zandile254/Portfolio → **Settings** → **Pages** (left sidebar).
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Set **Branch** to `main` and the folder to `/ (root)`, then click **Save**.
-4. Wait 1–2 minutes and refresh the page. The link https://zandile254.github.io/Portfolio/ appears at the top.
+Edit `cv/cv-source.html`, open it in Chrome or Edge, print to PDF (A4, "Background graphics" on, margins: default) and upload the result as `cv/Lucy-Wamboi-CV.pdf`, replacing the old one. Keep the public CV free of phone numbers and referee contact details.
 
-The repository must stay **public** for free GitHub Pages.
+## Adding GitHub later
 
-## Previewing locally (optional)
+When your first project repository is public, add a GitHub link next to LinkedIn in the HERO (`hero-links`) and CONTACT (`contact-list`) sections.
 
-Open `index.html` in any browser by double-clicking it.
+## GitHub Pages settings
+
+Settings → Pages → Source: **Deploy from a branch**, Branch: `main`, folder `/ (root)`. The repository must stay public for free hosting.

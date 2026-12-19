@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustration of a database and query results table">
+  <rect width="640" height="360" fill="#0B1F1B"/>
+  <!-- database cylinder -->
+  <g fill="#15352e" stroke="#D4AF37" stroke-width="3">
+    <path d="M70 90 v150 a80 26 0 0 0 160 0 v-150"/>
+    <ellipse cx="150" cy="90" rx="80" ry="26"/>
+  </g>
+  <path d="M70 140 a80 26 0 0 0 160 0 M70 190 a80 26 0 0 0 160 0" fill="none" stroke="#D4AF37" stroke-width="3"/>
+  <!-- arrow -->
+  <path d="M258 180 h52" stroke="#2E7D68" stroke-width="5" stroke-linecap="round"/>
+  <path d="M302 168 l14 12 l-14 12" fill="none" stroke="#2E7D68" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- result table -->
+  <rect x="340" y="70" width="250" height="220" rx="10" fill="#F6F3E9"/>
+  <rect x="340" y="70" width="250" height="34" rx="10" fill="#0F766E"/><rect x="340" y="92" width="250" height="12" fill="#0F766E"/>
+  <g fill="#c9cfc8">
+    <rect x="356" y="122" width="80" height="10" rx="3"/><rect x="460" y="122" width="50" height="10" rx="3"/><rect x="530" y="122" width="44" height="10" rx="3"/>
+    <rect x="356" y="152" width="96" height="10" rx="3"/><rect x="460" y="152" width="50" height="10" rx="3"/><rect x="530" y="152" width="44" height="10" rx="3"/>
+    <rect x="356" y="212" width="88" height="10" rx="3"/><rect x="460" y="212" width="50" height="10" rx="3"/><rect x="530" y="212" width="44" height="10" rx="3"/>
+    <rect x="356" y="242" width="70" height="10" rx="3"/><rect x="460" y="242" width="50" height="10" rx="3"/><rect x="530" y="242" width="44" height="10" rx="3"/>
+  </g>
+  <rect x="348" y="174" width="234" height="26" rx="5" fill="#f3e7bf"/>
+  <rect x="356" y="182" width="90" height="10" rx="3" fill="#b8901a"/><rect x="460" y="182" width="50" height="10" rx="3" fill="#b8901a"/><rect x="530" y="182" width="44" height="10" rx="3" fill="#b8901a"/>
+</svg>
