@@ -163,11 +163,14 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 .subheading { font-size: 1.3rem; margin: 2.5rem 0 1rem; }
 
 /* Social Lab photo gallery */
-.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.25rem; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 0.75rem; }
 .gallery figure { margin: 0; }
 .gallery img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; }
 .gallery img.pos-top { object-position: center 70%; }
 .gallery img.pos-face { object-position: center 20%; }
+.gallery-title { margin: 1.5rem 0 0; }
+.gallery-portrait { max-width: 720px; } /* video stills are low resolution: keep them small so they stay sharp */
+.gallery-portrait img { aspect-ratio: 3 / 4; object-position: center 40%; }
 .gallery figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 0.4rem; }
 
 /* ---------- Footer ---------- */
@@ -187,6 +190,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
   .tiles { gap: 0.75rem; }
   .tile span { font-size: 0.9rem; }
   .gallery { grid-template-columns: 1fr 1fr; }
+  .gallery-portrait { grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
   .section { padding: 3.25rem 0; }
   .card-grid.two { grid-template-columns: 1fr; }
   .impact-number { font-size: 1.6rem; }
