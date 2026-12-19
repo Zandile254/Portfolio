@@ -169,7 +169,6 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 .gallery img.pos-top { object-position: center 70%; }
 .gallery img.pos-face { object-position: center 20%; }
 .gallery-title { margin: 1.5rem 0 0; }
-.gallery-portrait { max-width: 720px; } /* video stills are low resolution: keep them small so they stay sharp */
 .gallery-portrait img { aspect-ratio: 3 / 4; object-position: center 40%; }
 .gallery figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 0.4rem; }
 
