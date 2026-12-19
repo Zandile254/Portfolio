@@ -205,6 +205,9 @@ a:hover { color: var(--forest); }
 .venture { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; padding: 2.5rem 0; border-top: 1px solid var(--line-dark); }
 .venture:first-of-type { border-top: 0; padding-top: 1rem; }
 .venture-media img { border-radius: var(--radius); border: 1px solid var(--line-dark); width: 100%; }
+.venture-shot { background: #fff; border-radius: var(--radius); padding: 1.25rem 1.25rem 0.75rem; }
+.venture-shot img { border: 0; border-radius: 6px; }
+.shot-caption { margin: 0.6rem 0 0; font-size: 0.8rem; color: var(--muted); text-align: center; }
 .venture-label { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; }
 .venture h3 { font-size: clamp(1.8rem, 3vw, 2.3rem); }
 .venture-lede { font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: var(--cream); }

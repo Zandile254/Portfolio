@@ -19,8 +19,8 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/pagella-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261219b">
-  <script src="main.js?v=20261219b" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261219c">
+  <script src="main.js?v=20261219c" defer></script>
 </head>
 <body>
 
@@ -140,8 +140,10 @@
             </p>
             <p>
               That work kept bringing me back to the same point: the answers were in the data, but finding them
-              by hand was slow. On one engagement I used Python to clean and match bank and general-ledger data,
-              narrowing a large set of transactions down to the ones that needed investigating.
+              by hand was slow. On one engagement there were no supporting documents at all, so I exported a year
+              of email as an MBOX archive, turned it into a searchable database, pulled out the invoices and quotes,
+              and matched them to the general ledger by document number. I used Python to clean and match the bank
+              and ledger data, narrowing a large set of transactions down to the ones that needed investigating.
             </p>
             <p>
               That's why I'm now in Berlin, studying data science at Gisma University of Applied Sciences and
@@ -242,6 +244,11 @@
                 <li>Led 8 full-cycle statutory audits across 5 sectors with an engagement team of 6, from audit strategy and budgets to final reports.</li>
                 <li>Ran fraud risk assessments and oversaw investigations into fraud, embezzlement and bribery, reporting to management, audit committees and legal counsel.</li>
                 <li>Reconstructed financial transactions from emails, messages and other alternative evidence on an engagement where the accounting records had reportedly been destroyed.</li>
+              </ul>
+              <h4>Forensic data work</h4>
+              <ul>
+                <li>On a reconciliation engagement with no supporting documents on file, exported a year of email from Gmail as an MBOX archive, converted it into a searchable database and used keyword searches to pull out invoices, quotes and other supporting documents.</li>
+                <li>Matched the recovered documents to general-ledger entries by document number, and used Python to clean and match bank and GL data down to the items that needed investigating.</li>
               </ul>
               <h4>As forensic contractor <span>Nov 2023 – Jan 2026 · clients confidential, described by sector</span></h4>
               <ul>
@@ -345,7 +352,7 @@
                   <dt>Objective</dt><dd>Reduce a full transaction population to the items that genuinely need review.</dd>
                   <dt>Dataset</dt><dd>Synthetic bank and GL data modelled on real engagement work. Client data stays confidential.</dd>
                   <dt>Method</dt><dd>Standardise dates, amounts and references; match exactly first, then within amount and date tolerances; flag unmatched and duplicate items.</dd>
-                  <dt>Background</dt><dd>Based on an approach I used on a forensic engagement.</dd>
+                  <dt>Background</dt><dd>Based on a forensic engagement where I also rebuilt the missing supporting evidence from a year of exported email (MBOX), searched it by keyword and matched invoices and quotes to the ledger by document number.</dd>
                 </dl>
                 <p class="publish-note">Findings, business implications, limitations and the GitHub link will be added when the project is complete.</p>
               </details>
@@ -422,8 +429,8 @@
 
     <!-- ============================================================
          VENTURES
-         EquipTrace image: replace images/equiptrace.svg with a real
-         screenshot when you have one (keep about 8:5 landscape).
+         EquipTrace image: images/equiptrace-screens.webp (+ .png fallback).
+         To change it, replace both files (landscape, about 8:5).
          Social Lab photos live in images/social-lab/.
          ============================================================ -->
     <section class="section dark" id="ventures">
@@ -433,8 +440,12 @@
 
         <!-- EquipTrace -->
         <article class="venture">
-          <div class="venture-media">
-            <img src="images/equiptrace.svg" alt="Illustration of an equipment tracking dashboard" width="800" height="500" loading="lazy">
+          <div class="venture-media venture-shot">
+            <picture>
+              <source srcset="images/equiptrace-screens.webp" type="image/webp">
+              <img src="images/equiptrace-screens.png" alt="EquipTrace on a laptop, showing the home dashboard with equipment in store, on site and missing, and upcoming events; and on a phone, scanning a crate's QR tag to check chairs out for an event" width="982" height="625" loading="lazy">
+            </picture>
+            <p class="shot-caption">Home dashboard on the web and check-out by QR scan on mobile.</p>
           </div>
           <div class="venture-text">
             <p class="venture-label">Founder &amp; CEO · Oct 2026 – present</p>
@@ -444,7 +455,7 @@
               <dt>The problem</dt>
               <dd>Event and production businesses manage a lot of equipment across many jobs. Knowing what they own, where it is and what's available is a day-to-day operational challenge.</dd>
               <dt>The product</dt>
-              <dd>A working platform covering equipment tracking, event management, equipment booking, user management and operational workflows.</dd>
+              <dd>A working platform on web and mobile: an equipment register with QR tags, check-out and check-in by scanning, an events calendar with booking status, team and user management, reports, and alerts for missing items.</dd>
               <dt>My role</dt>
               <dd>Product vision and strategy, translating customer problems into requirements, feature prioritisation, the business model and pricing, and customer discovery through product demonstrations.</dd>
               <dt>Where it stands</dt>

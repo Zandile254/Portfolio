@@ -47,7 +47,7 @@ In WRITING & INSIGHTS, change a topic's label to `<p class="status status-done">
 ## Pictures
 
 - **Your photo:** replace `images/lucy-wamboi.jpg` (portrait, roughly 5:6, under ~300 KB). Keep the same file name.
-- **EquipTrace:** the current image is an illustration. To use a real screenshot, upload it (landscape, roughly 8:5) and change `src="images/equiptrace.svg"` in VENTURES.
+- **EquipTrace:** replace `images/equiptrace-screens.webp` and `images/equiptrace-screens.png` with new versions (landscape, roughly 8:5), keeping the same names.
 - **Social Lab:** upload photos to `images/social-lab/`, then copy a `<figure> … </figure>` block and change the `src`, `alt` (a short description) and caption. Rows hold 3 photos. Remove camera/GPS data before uploading, and only post photos of people who are happy to appear online.
 
 ## Updating the CV
