@@ -34,17 +34,18 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+/* Overall size: everything in rem scales from this. 100% = browser default (16px). */
+html { font-size: 87.5%; scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body {
-  margin: 0; font-family: var(--sans); font-size: 1.0625rem; line-height: 1.7;
+  margin: 0; font-family: var(--sans); font-size: 1.0625rem; line-height: 1.65;
   color: var(--ink); background: #fff;
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; height: auto; display: block; }
 h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; line-height: 1.15; margin: 0 0 0.5em; color: var(--forest); }
-h2 { font-size: clamp(2rem, 4vw, 2.75rem); margin-bottom: 1.25rem; }
+h2 { font-size: clamp(1.9rem, 3.4vw, 2.5rem); margin-bottom: 1.25rem; }
 h3 { font-size: 1.35rem; }
 p { margin: 0 0 1em; }
 a { color: var(--teal); text-underline-offset: 3px; }
@@ -64,7 +65,7 @@ a:hover { color: var(--forest); }
 .dark a:hover { color: var(--cream); }
 .cream { background: var(--cream); }
 
-.section { padding: clamp(4rem, 8vw, 6.5rem) 0; }
+.section { padding: clamp(3.25rem, 6vw, 5rem) 0; }
 .kicker {
   font-family: var(--sans); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--gold-dark); margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.75rem;
@@ -90,7 +91,7 @@ a:hover { color: var(--forest); }
 
 /* ---------- Header ---------- */
 .site-header { position: sticky; top: 0; z-index: 100; background: rgba(11, 31, 27, 0.97); border-bottom: 1px solid var(--line-dark); }
-.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1.5rem; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 4.25rem; gap: 1.5rem; }
 .logo { font-family: var(--serif); font-size: 1.6rem; font-weight: 700; color: var(--cream); text-decoration: none; letter-spacing: 0.02em; }
 .logo span { color: var(--gold); }
 .logo:hover { color: var(--cream); }
@@ -103,10 +104,10 @@ a:hover { color: var(--forest); }
 .nav-toggle .bar { display: block; width: 24px; height: 2px; background: var(--cream); margin: 5px 0; transition: transform 0.2s, opacity 0.2s; }
 
 /* ---------- Hero ---------- */
-.hero { padding: clamp(3rem, 7vw, 5.5rem) 0 clamp(3rem, 6vw, 4.5rem); overflow: hidden; }
+.hero { padding: clamp(2.5rem, 5vw, 4rem) 0 clamp(2.75rem, 5vw, 4rem); overflow: hidden; }
 .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
 .eyebrow { font-size: 0.82rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.25rem; }
-.hero h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1.05; margin-bottom: 1.25rem; }
+.hero h1 { font-size: clamp(2.5rem, 4.6vw, 3.9rem); line-height: 1.05; margin-bottom: 1rem; }
 .hero-roles { font-weight: 600; color: var(--cream); font-size: 1.02rem; margin-bottom: 1.25rem; }
 .hero-roles span { font-weight: 400; color: var(--on-dark-muted); }
 .hero-tagline { font-family: var(--serif); font-style: italic; font-size: clamp(1.15rem, 2vw, 1.35rem); color: var(--cream); line-height: 1.5; max-width: 34ch; padding-left: 1rem; border-left: 2px solid var(--gold); }
@@ -116,7 +117,7 @@ a:hover { color: var(--forest); }
 .hero-links a { display: inline-flex; align-items: center; gap: 0.45rem; color: var(--on-dark); text-decoration: none; }
 .hero-links a:hover { color: var(--gold); }
 .hero-links svg { width: 18px; height: 18px; fill: currentColor; }
-.hero-photo { position: relative; margin: 0; justify-self: end; width: min(100%, 440px); }
+.hero-photo { position: relative; margin: 0; justify-self: end; width: min(100%, 400px); }
 .hero-photo::before { content: ""; position: absolute; inset: 1.25rem -1.25rem -1.25rem 1.25rem; border: 1.5px solid var(--gold); border-radius: var(--radius); }
 .hero-photo img { position: relative; border-radius: var(--radius); aspect-ratio: 5 / 6; object-fit: cover; object-position: center 25%; width: 100%; }
 
@@ -284,7 +285,8 @@ a:hover { color: var(--forest); }
 
 /* ---------- Mobile ---------- */
 @media (max-width: 600px) {
-  body { font-size: 1rem; }
+  html { font-size: 93.75%; }
+  body { font-size: 1.0625rem; }
   .container { width: min(100% - 2.25rem, 1180px); }
   .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
   .impact-grid li { padding: 1.75rem 0.75rem; }

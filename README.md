@@ -9,7 +9,7 @@ Plain HTML, CSS and a little JavaScript. No build step: GitHub Pages serves the 
 | Path | What it holds |
 |---|---|
 | `index.html` | All the text on the site. Each section is marked with a comment block, e.g. `<!-- EXPERIENCE -->`. |
-| `styles.css` | Colours, fonts and layout. Colours are set once at the top under `:root`. |
+| `styles.css` | Colours, fonts and layout. Colours are set once at the top under `:root`. Overall text size: `html { font-size: 87.5%; }` (raise for bigger, lower for smaller). |
 | `main.js` | Mobile menu, gentle fade-ins and the footer year. The site works without it. |
 | `cv/Lucy-Wamboi-CV.pdf` | The CV behind every "Download CV" button. |
 | `cv/cv-source.html` | The editable source of that PDF. |
@@ -20,7 +20,7 @@ Plain HTML, CSS and a little JavaScript. No build step: GitHub Pages serves the 
 
 ## After changing styles.css or main.js
 
-Browsers keep old copies of these files. In `index.html` (and `404.html` for the stylesheet), change the version number at the end of `styles.css?v=20261219` / `main.js?v=20261219` to today's date. That makes every visitor's browser fetch the new file.
+Browsers keep old copies of these files. In `index.html` (and `404.html` for the stylesheet), change the version number at the end of `styles.css?v=...` / `main.js?v=...` to today's date. That makes every visitor's browser fetch the new file.
 
 ## Editing text
 
